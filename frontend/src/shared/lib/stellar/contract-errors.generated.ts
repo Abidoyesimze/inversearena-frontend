@@ -117,6 +117,16 @@ export const CONTRACT_ERRORS = {
       18: "UpgradeHashMismatch",
     },
   },
+  idle_strategy: {
+    enumName: "StrategyError",
+    codes: {
+      1: "NotInitialized",
+      2: "AlreadyInitialized",
+      3: "Unauthorized",
+      4: "NotVault",
+      5: "InvalidAmount",
+    },
+  },
   oracle: {
     enumName: "OracleError",
     codes: {
@@ -179,10 +189,11 @@ export const CONTRACT_ERRORS = {
       14: "StrategyNotEmpty",
       15: "CapExceeded",
       16: "UnknownStrategy",
-      17: "StrategyShortPaid",
-      18: "StrategyOverReported",
-      19: "StrategyDepositMismatch",
-      20: "FeeOnTransferToken",
+      17: "StrategyBindingMismatch",
+      18: "StrategyShortPaid",
+      19: "StrategyOverReported",
+      20: "StrategyDepositMismatch",
+      21: "FeeOnTransferToken",
     },
   },
   staking: {
